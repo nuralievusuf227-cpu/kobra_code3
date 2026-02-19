@@ -15,14 +15,14 @@ from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, InlineKeyboardMarkup, InlineKeyboardButton, FSInputFile
 
 # ------------------ НАСТРОЙКИ ------------------
-TOKEN = "8369073573:AAElqcTgwYU_PxUeQbsL1zDIM-I82BL_LSQ"  # Замени на свой токен бота от BotFather
-ADMIN_ID = 7062797542  # Твой Telegram ID для уведомлений
-PHOTO_PATH = "2.jpg"  # Путь к фото для старта (загрузи фото в папку с кодом)
+TOKEN = ""  # Замени на свой токен бота от BotFather
+ADMIN_ID = 1234567  # Твой Telegram ID для уведомлений
+PHOTO_PATH = "3.jpg"  # Путь к фото для старта (загрузи фото в папку с кодом)
 
 # Карты для оплаты
 PAYMENT_CARDS = {
-    "Dushanbe City": "+992985313205",
-    "Visa": "+992985846905"
+    "Dushanbe City": "+992000000000",
+    "Visa": "+992000000000"
 }
 
 # Время обработки
